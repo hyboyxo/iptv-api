@@ -1,5 +1,5 @@
 🕘️更新时间,#genre#
-2026-12-22 04:04:43,http://cdn5.163189.xyz/163189/rthk33$订阅源
+2026-12-22 11:25:57,http://cdn5.163189.xyz/163189/rthk33$订阅源
 
 📺央视频道,#genre#
 CCTV-1,http://cdn5.163189.xyz/163189/rthk33$订阅源
@@ -227,6 +227,10 @@ CCTV-17,http://go.kdsvip.top/ysp/cctv17$订阅源
 山东生活,http://ls.qingting.fm/live/60260.m3u8$订阅源
 
 ☘️山西频道,#genre#
+古县综合,https://l2fpdktp.live.sxmty.com/live/hls/e4c3b363cc4549788e2d983f403e07db/d99ce1eb686e41b9afc888110bd95aa7.m3u8?zshanxd$订阅源
+古县综合,https://l2fpdktp.live.sxmty.com/live/hls/e4c3b363cc4549788e2d983f403e07db/d99ce1eb686e41b9afc888110bd95aa7.m3u8?zshanxd$订阅源
+汾西综合,https://qmmqvzoz.live.sxmty.com/live/hls/f24f8a390c084386a564074c9260100c/be3fdf07606145739ab2c4b80fe0136a.m3u8?zshanxd$订阅源
+汾西综合,https://qmmqvzoz.live.sxmty.com/live/hls/f24f8a390c084386a564074c9260100c/be3fdf07606145739ab2c4b80fe0136a.m3u8?zshanxd$订阅源
 
 ☘️安徽频道,#genre#
 铜陵新闻综合,https://ls.qingting.fm/live/21303/64k.m3u8$订阅源
@@ -262,6 +266,8 @@ CCTV-17,http://go.kdsvip.top/ysp/cctv17$订阅源
 🌊港·澳·台,#genre#
 翡翠台,http://ktpremium.world:2095/live/80996723/20332/492383.ts$订阅源
 翡翠台,http://ktpremium.world:2095/live/80996723/20332/492383.ts$订阅源
+明珠台,https://cdn3.indevs.in/stream/tvb/mzt/$订阅源
+明珠台,https://cdn3.indevs.in/stream/tvb/mzt/$订阅源
 明珠台,http://ktpremium.world:2095/live/80996723/20332/492386.ts$订阅源
 凤凰中文,http://cdn5.163189.xyz/163189/fhzw$订阅源
 凤凰中文,http://ktpremium.world:2095/live/80996723/20332/25984.ts$订阅源
@@ -285,6 +291,8 @@ TVBS亚洲,http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe
 
 🏀体育频道,#genre#
 CCTV-5+,http://go.kdsvip.top/ysp/cctv5p$订阅源
+足球频道,https://epg.pw/stream/c7df950876e6a1ceb8be74ee86f9f702cebbbae29f1d15124ef8f86fd43161cf.m3u8$订阅源
+足球频道,https://epg.pw/stream/c7df950876e6a1ceb8be74ee86f9f702cebbbae29f1d15124ef8f86fd43161cf.m3u8$订阅源
 
 🪁动画频道,#genre#
 浙江少儿,https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8$订阅源
