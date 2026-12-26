@@ -1,5 +1,5 @@
 🕘️更新时间,#genre#
-2026-12-26 01:31:12,http://cdn5.163189.xyz/163189/rthk33$订阅源
+2026-12-26 10:27:14,http://cdn5.163189.xyz/163189/rthk33$订阅源
 
 📺央视频道,#genre#
 CCTV-1,http://cdn5.163189.xyz/163189/rthk33$订阅源
@@ -30,8 +30,6 @@ CCTV-17,http://go.kdsvip.top/ysp/cctv17$订阅源
 💰央视付费频道,#genre#
 
 📡卫视频道,#genre#
-浙江卫视,https://ali-xwl.cztv.com/live/channel011080Pnew.m3u8$订阅源
-浙江卫视,https://ali-xwl.cztv.com/live/channel011080Pnew.m3u8$订阅源
 北京卫视,http://go.kdsvip.top/ysp/bjws$订阅源
 湖北卫视,http://go.kdsvip.top/ysp/hubws$订阅源
 黑龙江卫视,http://go.kdsvip.top/ysp/hljws$订阅源
@@ -74,6 +72,7 @@ CCTV-17,http://go.kdsvip.top/ysp/cctv17$订阅源
 浙江钱江台,https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8$订阅源
 浙江经济生活,https://ali-xwl.cztv.com/live/channel03720Pnew.m3u8$订阅源
 浙江经济生活,https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8$订阅源
+浙江教育,http://ali-m-l.cztv.com/channels/lantian/channel04/720p.m3u8$订阅源
 浙江教育,http://ali-m-l.cztv.com/channels/lantian/channel04/720p.m3u8$订阅源
 浙江新闻,https://ali-xwl.cztv.com/live/channel071080Pnew.m3u8$订阅源
 浙江新闻,http://ali-m-l.cztv.com/channels/lantian/channel07/720p.m3u8$订阅源
@@ -156,9 +155,6 @@ CCTV-17,http://go.kdsvip.top/ysp/cctv17$订阅源
 
 ☘️四川频道,#genre#
 叙永综合,rtmp://luzhi.xuyongrongmei.com:1935/live/xyxw?zsicd$订阅源
-旺苍新闻综合,http://live.spccmc.com:90/live/spxwzh.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]$订阅源
-旺苍新闻综合,http://live.spccmc.com:90/live/spxwzh.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]$订阅源
-松潘新闻综合,http://live.spccmc.com:90/live/spxwzh.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]$订阅源
 汶川新闻综合,rtmp://live.iwcmt.cn:1936/live/zhxw$订阅源
 汶川新闻综合,http://live.iwcmt.cn:90/live/zhxw.m3u8$订阅源
 汶川新闻综合,http://live.iwcmt.cn:90/live/zhxw.m3u8$订阅源
@@ -264,17 +260,16 @@ CCTV-17,http://go.kdsvip.top/ysp/cctv17$订阅源
 黑龙江新闻,https://ls.qingting.fm/live/4974/64k.m3u8$订阅源
 
 🌊港·澳·台,#genre#
-翡翠台,https://10.fast.hidns.vip/163189/fct/$订阅源
-翡翠台,https://10.fast.hidns.vip/163189/fct/$订阅源
 翡翠台,http://cdn5.163189.xyz/163189/hlfct$订阅源
 翡翠台,https://cdn.qd.je/163189.php?id=jade$订阅源
 翡翠台,https://cdn.qd.je/163189.php?id=jade$订阅源
+翡翠台,https://10.fast.hidns.vip/163189/fct/$订阅源
+翡翠台,https://10.fast.hidns.vip/163189/fct/$订阅源
 明珠台,https://cdn3.indevs.in/stream/tvb/mzt/$订阅源
 明珠台,https://cdn3.indevs.in/stream/tvb/mzt/$订阅源
 凤凰中文,http://cdn5.163189.xyz/163189/fhzw$订阅源
 凤凰中文,https://cdn.qd.je/163189.php?id=fhzw$订阅源
 凤凰资讯,http://cdn5.163189.xyz/163189/fhzx$订阅源
-凤凰资讯,https://cdn.qd.je/163189.php?id=fhzx$订阅源
 凤凰香港,http://cdn5.163189.xyz/163189/fhhk$订阅源
 TVBS亚洲,http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8?zshijd$LR•IPV4『线路8』
 TVBS亚洲,http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8?zshijd$LR•IPV4『线路8』
@@ -318,9 +313,9 @@ CCTV-15,http://go.kdsvip.top/ysp/cctv15$订阅源
 天龙八部,https://live.metshop.top/huya/23903123$订阅源
 鹿鼎记,https://live.ottiptv.cc/yy/28265277$订阅源
 鹿鼎记,https://live.ottiptv.cc/yy/28265277$订阅源
+鹿鼎记,https://lunbo.ottiptv.cc/yy/1354658049$订阅源
+鹿鼎记,https://lunbo.ottiptv.cc/yy/1354658049$订阅源
 鹿鼎记,https://live.metshop.top/huya/23650774$订阅源
-鹿鼎记,https://lunbo.ottiptv.cc/yy/1354658049$订阅源
-鹿鼎记,https://lunbo.ottiptv.cc/yy/1354658049$订阅源
 仙剑奇侠传,https://live.ottiptv.cc/yy/1382749903$订阅源
 仙剑奇侠传,https://live.metshop.top/yy/1382749903$订阅源
 西游记,https://live.ottiptv.cc/huya/26355861$订阅源
@@ -329,11 +324,11 @@ CCTV-15,http://go.kdsvip.top/ysp/cctv15$订阅源
 三国演义,https://live.metshop.top/huya/11602081$订阅源
 水浒传,https://live.ottiptv.cc/yy/1353873252$订阅源
 新白娘子传奇,https://live.ottiptv.cc/yy/1354490667$订阅源
-新白娘子传奇,https://live.metshop.top/yy/1354490667$订阅源
 新白娘子传奇,https://lunbo.ottiptv.cc/yy/1354930969$订阅源
+新白娘子传奇,https://live.metshop.top/yy/1354490667$订阅源
 封神榜,https://live.ottiptv.cc/huya/29465849$订阅源
+封神榜,https://lbds.us.ci/29465849$订阅源
+封神榜,https://lbds.us.ci/29465849$订阅源
 封神榜,https://live.metshop.top/huya/29465849$订阅源
-封神榜,https://lbds.us.ci/29465849$订阅源
-封神榜,https://lbds.us.ci/29465849$订阅源
 射雕英雄传,https://live.ottiptv.cc/huya/23824164$订阅源
 射雕英雄传,https://live.metshop.top/huya/23824164$订阅源
